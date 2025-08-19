@@ -1,0 +1,457 @@
+.sensory-module {
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.module-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background: #f8fafc;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.module-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.module-title h4 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.module-tabs {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.tab {
+  padding: 0.5rem 1rem;
+  border: 1px solid #cbd5e0;
+  background: white;
+  color: #4a5568;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-radius: 6px;
+}
+
+.tab:hover {
+  background: #f7fafc;
+  border-color: #a0aec0;
+}
+
+.tab.active {
+  background: #4299e1;
+  color: white;
+  border-color: #3182ce;
+}
+
+.module-content {
+  padding: 1.5rem;
+}
+
+.basic-controls,
+.advanced-controls {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.control-group label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+  color: #2d3748;
+  font-size: 0.875rem;
+}
+
+.slider-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.slider {
+  flex: 1;
+  height: 6px;
+  border-radius: 3px;
+  background: #e2e8f0;
+  outline: none;
+  -webkit-appearance: none;
+}
+
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #4299e1;
+  cursor: pointer;
+  border: 2px solid white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #4299e1;
+  cursor: pointer;
+  border: 2px solid white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.slider-value {
+  min-width: 60px;
+  text-align: right;
+  font-weight: 600;
+  color: #4299e1;
+  font-size: 0.875rem;
+}
+
+.input-container {
+  display: flex;
+  align-items: center;
+}
+
+.number-input,
+.color-input {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  width: 120px;
+}
+
+.number-input:focus,
+.color-input:focus {
+  outline: none;
+  border-color: #4299e1;
+  box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.1);
+}
+
+.select-input {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  background: white;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.select-input:focus {
+  outline: none;
+  border-color: #4299e1;
+  box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.1);
+}
+
+.color-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.color-picker {
+  width: 50px;
+  height: 40px;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  cursor: pointer;
+  padding: 0;
+}
+
+.device-bindings {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.connected-devices h5 {
+  margin: 0 0 1rem 0;
+  color: #2d3748;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.no-devices-message {
+  padding: 2rem;
+  text-align: center;
+  color: #718096;
+  font-size: 0.875rem;
+  background: #f7fafc;
+  border-radius: 8px;
+  border: 1px dashed #cbd5e0;
+}
+
+.device-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.device-binding {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+.device-info {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #2d3748;
+  font-weight: 500;
+}
+
+.binding-controls label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.binding-controls input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #4299e1;
+}
+
+/* Visual Module Specific Styles */
+.visual-module .module-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.visual-module .module-title {
+  color: white;
+}
+
+.visual-module .tab.active {
+  background: #667eea;
+  border-color: #5a67d8;
+}
+
+/* Haptic Module Specific Styles */
+.haptic-module .module-header {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+}
+
+.haptic-module .module-title {
+  color: white;
+}
+
+.haptic-module .tab.active {
+  background: #f093fb;
+  border-color: #e879f9;
+}
+
+/* Environmental Module Specific Styles */
+.environmental-module .module-header {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  color: white;
+}
+
+.environmental-module .module-title {
+  color: white;
+}
+
+.environmental-module .tab.active {
+  background: #4facfe;
+  border-color: #3b82f6;
+}
+
+/* Audio Module Specific Styles */
+.audio-module .module-header {
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+  color: white;
+}
+
+.audio-module .module-title {
+  color: white;
+}
+
+.audio-module .tab.active {
+  background: #a8edea;
+  border-color: #81e6d9;
+}
+
+/* Button Groups */
+.button-group {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.option-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  background: white;
+  color: #4a5568;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.option-btn:hover {
+  background: #f7fafc;
+  border-color: #a0aec0;
+}
+
+.option-btn.active {
+  background: #4299e1;
+  color: white;
+  border-color: #3182ce;
+}
+
+/* Zone Grid for Haptic */
+.zone-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  max-width: 300px;
+}
+
+.zone-btn {
+  padding: 0.75rem;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  background: white;
+  color: #4a5568;
+  font-size: 0.75rem;
+  text-transform: capitalize;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.zone-btn:hover {
+  background: #f7fafc;
+  border-color: #a0aec0;
+}
+
+.zone-btn.active {
+  background: #f093fb;
+  color: white;
+  border-color: #e879f9;
+}
+
+/* Envelope Controls */
+.envelope-controls {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.envelope-param {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.envelope-param label {
+  font-size: 0.75rem;
+  color: #718096;
+}
+
+.number-input.small {
+  width: 80px;
+}
+
+/* Environmental Controls */
+.environmental-controls {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.oscillation-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.checkbox-label input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #4facfe;
+}
+
+/* Scent Controls */
+.scent-controls {
+  display: grid;
+  gap: 1rem;
+}
+
+.control-subgroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.control-subgroup label {
+  font-size: 0.875rem;
+  color: #4a5568;
+  font-weight: 500;
+}
+
+/* Audio Controls */
+.fade-controls {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.fade-param {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.fade-param label {
+  font-size: 0.75rem;
+  color: #718096;
+}
+
+.binaural-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.device-battery {
+  font-size: 0.75rem;
+  color: #38a169;
+  font-weight: 500;
+}
